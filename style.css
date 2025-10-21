@@ -1,0 +1,185 @@
+/* ==============================
+   STYLE GLOBAL UNTUK SEMUA HALAMAN
+   ============================== */
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto; /* Header - Main - Footer */
+  min-height: 100vh; /* Selalu isi tinggi layar penuh */
+  line-height: 1.6;
+  font-size: 16px;
+  color: #222;
+  background-color: #f9f9f9;
+}
+
+/* ==============================
+   HEADER
+   ============================== */
+header {
+  background-color: #333;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+/* Header container berisi logo + navigasi */
+.header-container {
+  display: flex;
+  justify-content: space-between; /* Logo di kiri, menu di kanan */
+  align-items: center;
+}
+
+/* Logo FTI */
+.logo-fti {
+  width: 60px;
+  height: auto;
+}
+
+/* ==============================
+   NAVIGASI
+   ============================== */
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: #ffcc00;
+}
+
+/* ==============================
+   MAIN / KONTEN UTAMA
+   ============================== */
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Untuk teks di halaman about agar lebih rapi */
+main p {
+  max-width: 700px;
+  margin: 10px auto;
+}
+
+/* Gambar responsif (foto profil, logo, galeri) */
+.responsive {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ==============================
+   GALERI (My Holiday)
+   ============================== */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ==============================
+   FORMULIR (Registration)
+   ============================== */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+/* ==============================
+   DAFTAR (About Page)
+   ============================== */
+ul,
+ol {
+  list-style-position: inside;
+  text-align: center;
+  padding-left: 0;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto; /* Dorong footer ke bawah */
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 5px 0;
+  }
+
+  form {
+    width: 90%;
+  }
+}
